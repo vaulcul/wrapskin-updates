@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-rc1",
-  "download_url": "https://github.com/vaulcul/WrapSkinStudio/releases/tag/v1.0.0-rc1",
-  "release_notes": "WrapSkin Studio v1.0.0-rc1 is available. Visit the link to download."
+  "version": "1.0.0",
+  "download_url": "https://github.com/vaulcul/WrapSkinStudio",
+  "release_notes": "WrapSkin Studio v1.0.0 — initial release."
 }
